@@ -1,0 +1,19 @@
+commit 42d4b0a08c644fb382a06c2da857305c22421acc
+Author: Alex Wiemer <acw33@njit.edu>
+Date:   Mon Feb 16 22:55:43 2026 -0500
+
+    Revert "”changedhostname”"
+    
+    This reverts commit a74b356774480c3ae297241b374ced60493e81e7.
+
+commit a74b356774480c3ae297241b374ced60493e81e7
+Author: Alex Wiemer <acw33@njit.edu>
+Date:   Mon Feb 16 22:55:01 2026 -0500
+
+    ”changedhostname”
+
+commit 349a392d792e3f49c66a7a46dd62a9690761f156
+Author: Alex Wiemer <acw33@njit.edu>
+Date:   Mon Feb 16 22:10:18 2026 -0500
+
+    Initial commit
